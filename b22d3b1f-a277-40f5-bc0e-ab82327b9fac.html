@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizica Lessons - Învață Fizica Ușor</title>
+    <meta name="description" content="Platformă educațională pentru învățarea fizicii cu lecții interactive și exemple practice">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#dc2626",
+                        secondary: "#991b1b",
+                        accent: "#fef2f2",
+                        dark: "#1f2937"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-white font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center">
+                        <i class="fas fa-atom text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-900">Fizica<span class="text-red-600">Lessons</span></span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-red-600 font-medium transition-colors">Acasă</a>
+                    <a href="#" class="text-gray-700 hover:text-red-600 font-medium transition-colors">Lecții</a>
+                    <a href="#" class="text-gray-700 hover:text-red-600 font-medium transition-colors">Despre</a>
+                    <a href="#" class="text-gray-700 hover:text-red-600 font-medium transition-colors">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors font-medium">
+                        Începe acum
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-red-50 to-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                        Învață <span class="text-red-600">Fizica</span><br>Modul Simplu
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Descoperă lumea fascinantă a fizicii prin lecții interactive, experimente virtuale și explicații clare. Perfect pentru studenți și pasionați.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-red-600 text-white px-8 py-3 rounded-lg hover:bg-red-700 transition-colors font-medium text-lg">
+                            Explorează Lecțiile
+                        </button>
+                        <button class="border-2 border-red-600 text-red-600 px-8 py-3 rounded-lg hover:bg-red-600 hover:text-white transition-colors font-medium text-lg">
+                            Vezi Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img 
+                        src="https://picsum.photos/600/400?random=1" 
+                        alt="Experiment de fizică demonstrativ" 
+                        class="rounded-2xl shadow-2xl"
+                        loading="lazy"
+                    />
+                    <div class="absolute -bottom-4 -left-4 bg-red-600 text-white px-6 py-3 rounded-lg shadow-lg">
+                        <p class="font-semibold">100+ Lecții Interactive</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Lessons -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Lecții Populare</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Alege din colecția noastră de lecții bine structurate, acoperind toate domeniile fizicii
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-gray-100 overflow-hidden">
+                    <img 
+                        src="https://picsum.photos/400/250?random=2" 
+                        alt="Mecanică clasică - mișcare și forțe" 
+                        class="w-full h-48 object-cover"
+                        loading="lazy"
+                    />
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-medium">Mecanică</span>
+                            <span class="ml-auto text-sm text-gray-500"><i class="fas fa-clock mr-1"></i>45 min</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Mecanică Clasică</h3>
+                        <p class="text-gray-600 mb-4">
+                            Învață despre mișcare, forțe, energie și legile lui Newton cu exemple practice.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-red-600 font-semibold">Gratuit</span>
+                            <button class="text-red-600 hover:text-red-700 font-medium flex items-center">
+                                Începe lecția <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-gray-100 overflow-hidden">
+                    <img 
+                        src="https://picsum.photos/400/250?random=3" 
+                        alt="Electricitate și magnetism" 
+                        class="w-full h-48 object-cover"
+                        loading="lazy"
+                    />
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-medium">Electromagnetism</span>
+                            <span class="ml-auto text-sm text-gray-500"><i class="fas fa-clock mr-1"></i>60 min</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Electricitate și Magnetism</h3>
+                        <p class="text-gray-600 mb-4">
+                            Explorează conceptele de curent electric, câmp magnetic și inducție electromagnetică.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-red-600 font-semibold">Gratuit</span>
+                            <button class="text-red-600 hover:text-red-700 font-medium flex items-center">
+                                Începe lecția <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-gray-100 overflow-hidden">
+                    <img 
+                        src="https://picsum.photos/400/250?random=4" 
+                        alt="Termodinamică și căldură" 
+                        class="w-full h-48 object-cover"
+                        loading="lazy"
+                    />
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-medium">Termodinamică</span>
+                            <span class="ml-auto text-sm text-gray-500"><i class="fas fa-clock mr-1"></i>50 min</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Termodinamică</h3>
+                        <p class="text-gray-600 mb-4">
+                            Studiază legile termodinamicii, transferul de căldură și comportamentul gazelor.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-red-600 font-semibold">Gratuit</span>
+                            <button class="text-red-600 hover:text-red-700 font-medium flex items-center">
+                                Începe lecția <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="bg-white border-2 border-red-600 text-red-600 px-8 py-3 rounded-lg hover:bg-red-600 hover:text-white transition-colors font-medium">
+                Vezi toate lecțiile <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-16 bg-red-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">De ce să alegi FizicaLessons?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-vial text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Experimente Virtuale</h3>
+                    <p class="text-gray-600">
+                        Realizează experimente de fizică în mediul virtual, în siguranță și fără echipament special.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Explicații Clare</h3>
+                    <p class="text-gray-600">
+                        Concepte complexe explicate pas cu pas, cu analogii și exemple din viața reală.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-graduation-cap text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Progres Personalizat</h3>
+                    <p class="text-gray-600">
+                        Urmărește-ți progresul și primește recomandări bazate pe nivelul tău de cunoaștere.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-red-600">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+                    Gata să începi aventura în lumea fizicii?
+                </h2>
+                <p class="text-red-100 text-lg mb-8 max-w-2xl mx-auto">
+                    Alătură-te comunității noastre de peste 10.000 de studenți care învață fizica într-un mod distractiv și eficient.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-red-600 px-8 py-3 rounded-lg hover:bg-gray-100 transition-colors font-medium text-lg">
+                        Creează Cont Gratuit
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-3 rounded-lg hover:bg-white hover:text-red-600 transition-colors font-medium text-lg">
+                        Află mai multe
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div>
+                        <div class="flex items-center space-x-2 mb-4">
+                            <div class="w-8 h-8 bg-red-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-atom text-white"></i>
+                            </div>
+                            <span class="text-xl font-bold">Fizica<span class="text-red-400">Lessons</span></span>
+                        </div>
+                        <p class="text-gray-400">
+                            Platformă educațională dedicată învățării fizicii prin metode moderne și interactive.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Lecții</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Mecanică</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Electromagnetism</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Termodinamică</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Optica</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Resurse</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Ghiduri</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Suport</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center space-x-2">
+                                <i class="fas fa-envelope text-red-400"></i>
